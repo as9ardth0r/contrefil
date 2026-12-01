@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contrefil — cette photo d'annonce a-t-elle été retouchée ?</title>
+  <meta name="description" content="Déposez une photo d'annonce immobilière ou de location : Contrefil cherche les retouches, les zones recopiées, les photos anciennes ou récupérées ailleurs. Rien n'est envoyé.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="top">
+    <a href="#" class="brand" id="home" aria-label="Contrefil, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 20l8 8" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M8 13h10M13 8v10" stroke="var(--grave)" stroke-width="2"/></svg>
+      <span>Contrefil</span>
+    </a>
+    <p class="privacy">Les photos sont examinées dans votre navigateur. Rien n'est envoyé.</p>
+  </header>
+  <main id="app"></main>
+  <div class="drop-overlay" id="drop-overlay" hidden><p>Lâchez la photo pour l'examiner</p></div>
+  <input type="file" id="pick" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp,.heic" hidden>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
